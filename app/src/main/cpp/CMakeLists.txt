@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(vieneu_nano)
+add_library(vieneu_nano SHARED vieneu_nano.cpp)
+target_include_directories(vieneu_nano PRIVATE ${CMAKE_SOURCE_DIR}/include)
+target_link_libraries(vieneu_nano log dl)

@@ -1,0 +1,25 @@
+# build
+build/
+app/build/
+app/.cxx/
+.gradle/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ghi chep ca nhan (khong dua len repo)
+AUDIT_HANDOFF.md
+GEMINI_LIVE_ANALYSIS.md
+
+# ket qua thu nghiem
+*.wav
+captures/
